@@ -1,0 +1,5 @@
+{
+  "name": "MediHire Dashboard",
+  "description": "Hospital HR recruitment assistant for analyzing CVs and managing candidate pipelines.",
+  "requestFramePermissions": []
+}
